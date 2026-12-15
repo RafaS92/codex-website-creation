@@ -17,16 +17,6 @@ Use this workflow when the user asks Codex to create a website through an approv
 - Treat Stitch screen-level data as required for visual fidelity. Design-system tokens alone are not enough to build from.
 - Do not build code until the Codex handoff document is approved.
 
-## Global Skill Usage
-
-Use these globally installed skills when their stage is active:
-
-```text
-~/.codex/skills/senior-frontend/SKILL.md
-```
-
-- Use `senior-frontend` during the Website Build stage after implementation and before writing the build summary.
-
 ## Project Structure
 
 For a project named `project-name`, use:
@@ -191,15 +181,11 @@ website-projects/project-name/documents/03-codex-technical-handoff.md
 
 Before building, verify that `02-design.md` has `Stitch Fidelity Source Status: SCREEN_LEVEL_READY` or `Stitch Fidelity Source Status: USER_EXPORT_READY`. If the status is `DESIGN_SYSTEM_ONLY_BLOCKED`, stop and ask for screen-level Stitch exports instead of building.
 
-Required QA skill for this stage:
+Once those checks pass, load the installed `senior-frontend` skill from `~/.codex/skills/senior-frontend/SKILL.md` before editing code. Apply its relevant component, accessibility, and performance guidance within the stack and design specified in the approved handoff.
 
-```text
-~/.codex/skills/senior-frontend/SKILL.md
-```
+After implementation, use `senior-frontend` to check functionality, code quality, UI accuracy, responsive behavior, accessibility, performance, maintainability, and production readiness. Compare the implementation with the Stitch screenshots or exports in `documents/stitch/` when those files exist. If the skill is unavailable, perform the same QA checks directly and record the fallback.
 
-After implementation, use `senior-frontend` to check functionality, code quality, UI accuracy, responsive behavior, accessibility, performance, maintainability, and production readiness before finalizing the build summary. Include a visual fidelity check against the Stitch screenshots/exports in `documents/stitch/` when those files exist.
-
-After building, save a summary here:
+After QA, record the skill used and the verification results in the build summary:
 
 ```text
 website-projects/project-name/documents/04-build-summary.md

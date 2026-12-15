@@ -84,10 +84,9 @@ Start or continue logic:
   website-projects/[PROJECT_NAME]/
 - Use the approved handoff as the main source of truth.
 - Before building, verify 02-design.md still has `Stitch Fidelity Source Status: SCREEN_LEVEL_READY` or `Stitch Fidelity Source Status: USER_EXPORT_READY`.
-- After implementation, use the global senior frontend QA skill before finalizing the build summary:
-  ~/.codex/skills/senior-frontend/SKILL.md
-- Include visual fidelity QA against files in website-projects/[PROJECT_NAME]/documents/stitch/ when those files exist.
-- Save a build summary to:
+- Once those checks pass, load senior-frontend from ~/.codex/skills/senior-frontend/SKILL.md before editing code. Apply its relevant component, accessibility, and performance guidance within the approved stack and design.
+- After implementation, use senior-frontend for the QA checks in Stage 5 of workflow.md. Compare the implementation with the Stitch screenshots or exports in website-projects/[PROJECT_NAME]/documents/stitch/ when those files exist. If the skill is unavailable, perform the same QA checks directly and record the fallback.
+- Record the skill used and the verification results in the build summary at:
   website-projects/[PROJECT_NAME]/documents/04-build-summary.md
 
 Revision rules:

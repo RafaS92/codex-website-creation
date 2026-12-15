@@ -114,10 +114,10 @@ Before running the complete workflow, you need:
 - **Codex** with access to this repository
 - **Google Stitch** for the visual design stage
 - **Stitch MCP access** if Codex will retrieve project and screen information directly
-- A globally available **senior frontend QA skill** for the build stage, or an equivalent QA process configured for your environment
+- The globally installed **`senior-frontend`** skill for implementation and QA in the build stage
 - Client input such as a questionnaire, project notes, content, links, logos, screenshots, or moodboards
 
-The workflow currently references this skill path:
+Stage 5 loads `senior-frontend` after the technical handoff is approved and the Stitch reference check passes. Codex uses it during implementation and again for QA before writing `04-build-summary.md`. The workflow and its copy-ready prompt reference the installed skill at:
 
 ```text
 ~/.codex/skills/senior-frontend/SKILL.md
@@ -429,9 +429,9 @@ I edited it manually. Treat the saved file as the current source of truth.
 
 Confirm that screen-level references exist in `documents/stitch/`, then ask Codex to run a visual-fidelity comparison against those exact files. Update the implementation and record the result in `04-build-summary.md`.
 
-### The configured QA skill cannot be found
+### The senior-frontend skill cannot be found
 
-The repository contains a machine-specific skill path. Install or locate an equivalent frontend QA skill, update both workflow references, and rerun the build QA stage.
+Check the installed path in [Requirements](#requirements). If the skill is unavailable during a build, perform the Stage 5 QA checks directly and record the fallback in `04-build-summary.md`.
 
 ## Demonstration Guide
 
