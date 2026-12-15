@@ -9,8 +9,8 @@ This repository is a **workflow definition and prompt toolkit**, not a standalon
 The workflow transforms a questionnaire, discovery notes, reference links, screenshots, and brand assets into a complete website through five controlled stages:
 
 1. **Discovery** — interprets the client's business, audience, goals, content, and brand direction.
-2. **Google Stitch Prompt Kit** — creates one project-specific master brief, three visually distinct complete-website prompts, and a neutral comparison checklist.
-3. **Google Stitch Design** — explores the directions in separate Stitch branches, selects one, and verifies that screen-level implementation references are available.
+2. **Google Stitch Brief** — creates one copy-ready prompt for the complete website.
+3. **Google Stitch Design** — generates one design for desktop and mobile, refines it through review, and verifies the screen-level references.
 4. **Codex Technical Handoff** — translates the strategy and approved design into a frontend implementation blueprint.
 5. **Website Build and QA** — creates the website, verifies it against the approved design, and records the result.
 
@@ -41,16 +41,15 @@ Client questionnaire and references
           Human approval
                 │
                 ▼
-      Stitch prompt kit
-       A / B / C prompts
+      Stitch brief
                 │
           Human approval
                 │
                 ▼
- Google Stitch design branches
-        A / B / C comparison
+     Google Stitch design
+        Desktop and mobile
                 │
- Choose and refine one design
+      Review and refine
                 │
                 ▼
   02. Final design document
@@ -83,7 +82,7 @@ The complete workflow contract is defined in [`workflow.md`](workflow.md).
 ├── video.md
 ├── agents/
 │   ├── discovery_strategy_agent.md
-│   ├── stitch_directions_agent.md
+│   ├── stitch_brief_agent.md
 │   └── codex_handoff_agent.md
 ├── templates/
 │   ├── codex-website-workflow-prompt.md
@@ -98,7 +97,7 @@ The complete workflow contract is defined in [`workflow.md`](workflow.md).
 | --- | --- |
 | [`workflow.md`](workflow.md) | Defines stage order, approval rules, required artifacts, Stitch fidelity statuses, and continuation behavior. |
 | [`agents/discovery_strategy_agent.md`](agents/discovery_strategy_agent.md) | Instructs the Discovery agent to turn raw client answers into an actionable website strategy. |
-| [`agents/stitch_directions_agent.md`](agents/stitch_directions_agent.md) | Creates a reusable project-specific master brief, three copy-ready visual direction prompts, and a comparison checklist. |
+| [`agents/stitch_brief_agent.md`](agents/stitch_brief_agent.md) | Creates one project-specific Stitch brief with the full site scope and visual design requirements. |
 | [`agents/codex_handoff_agent.md`](agents/codex_handoff_agent.md) | Instructs the Handoff agent to convert approved discovery and design material into a technical implementation plan. |
 | [`templates/codex-website-workflow-prompt.md`](templates/codex-website-workflow-prompt.md) | Reusable prompt for starting, continuing, or revising a website workflow. |
 | [`templates/sanity-create-studio-prompt.md`](templates/sanity-create-studio-prompt.md) | Optional prompt for adding a Sanity Studio and connecting selected frontend content. |
@@ -195,9 +194,9 @@ You may also edit the generated Markdown file directly. The workflow requires Co
 
 ### 4. Create the Google Stitch Design
 
-After the Discovery document is approved, Codex generates the Stitch prompt kit under `documents/stitch-prompts/` and pauses for review. The kit is generated from the current project's discovery summary, so the workflow works for different clients without embedding a specific business or visual style.
+After Discovery is approved, Codex saves a copy-ready prompt in `documents/stitch-brief.md` and pauses for review.
 
-After the prompt kit is approved, create one Stitch project and run Directions A, B, and C in separate agent threads or branches. Generate the same complete desktop and mobile page set for each direction, compare them, choose one, and make any corrections directly in Google Stitch until one final design remains.
+After you approve the brief, Codex uses the Stitch integration to generate one complete website design for desktop and mobile. Review both views in Stitch and send any revisions for the same design.
 
 When the design is ready, tell Codex:
 
@@ -225,12 +224,7 @@ website-projects/project-name/
 ├── documents/
 │   ├── 00-questionnaire.md
 │   ├── 01-client-discovery-summary.md
-│   ├── stitch-prompts/
-│   │   ├── 00-master-brief.md
-│   │   ├── 01-direction-a.md
-│   │   ├── 02-direction-b.md
-│   │   ├── 03-direction-c.md
-│   │   └── 04-comparison-checklist.md
+│   ├── stitch-brief.md
 │   ├── 02-design.md
 │   ├── 03-codex-technical-handoff.md
 │   ├── 04-build-summary.md

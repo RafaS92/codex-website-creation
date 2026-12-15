@@ -10,10 +10,9 @@ Use this workflow when the user asks Codex to create a website through an approv
 - Stop after each stage and wait for explicit user approval.
 - Save every stage output as an editable markdown document.
 - Read the latest saved documents before continuing, because the user may edit them manually.
-- Generate a reusable three-direction Stitch prompt kit from each project's approved discovery summary; never hard-code a client or visual style in the workflow itself.
-- Keep content, sitemap, functionality, conversion priorities, and fixed brand constraints identical across Directions A, B, and C. Only the visual system may vary.
+- Create one Stitch brief from the approved Discovery summary. Preserve the approved content, site structure, functionality, conversion priorities, and brand requirements through design revisions.
 - Use user-provided links, screenshots, attached images, assets, and notes as context.
-- Use the Stitch MCP only after the user confirms the Google Stitch design is ready.
+- Use Stitch MCP to create and refine one design after the user approves the Stitch brief. Retrieve final design files after the user confirms the design is ready.
 - Treat Stitch screen-level data as required for visual fidelity. Design-system tokens alone are not enough to build from.
 - Do not build code until the Codex handoff document is approved.
 
@@ -26,12 +25,7 @@ website-projects/project-name/
   documents/
     00-questionnaire.md
     01-client-discovery-summary.md
-    stitch-prompts/
-      00-master-brief.md
-      01-direction-a.md
-      02-direction-b.md
-      03-direction-c.md
-      04-comparison-checklist.md
+    stitch-brief.md
     02-design.md
     03-codex-technical-handoff.md
     04-build-summary.md
@@ -61,14 +55,14 @@ website-projects/project-name/documents/01-client-discovery-summary.md
 
 Stop after creating or updating the output. Wait for approval.
 
-### 2. Google Stitch Prompt Kit
+### 2. Google Stitch Brief
 
 Trigger this only after `01-client-discovery-summary.md` is approved.
 
 Agent:
 
 ```text
-agents/stitch_directions_agent.md
+agents/stitch_brief_agent.md
 ```
 
 Input:
@@ -80,26 +74,27 @@ website-projects/project-name/documents/01-client-discovery-summary.md
 Output:
 
 ```text
-website-projects/project-name/documents/stitch-prompts/
+website-projects/project-name/documents/stitch-brief.md
 ```
 
-The agent must create one shared master brief, three separate copy-ready prompts, and a neutral comparison checklist. Each prompt must cover the complete canonical website and contain the same shared brief verbatim. Only the visual direction may change.
+Create one self-contained, copy-ready brief for the complete website. Define the page and section structure, approved content, interactions, concrete visual approach, asset use, and desktop and mobile requirements. Use the approved Discovery as the source of truth.
 
-Stop after creating or updating the prompt kit. Wait for approval.
+Stop after creating or updating the brief. Wait for approval.
 
 ### 3. Google Stitch Design
 
-Trigger this only after the Stitch prompt kit is approved.
+Trigger this only after the Stitch brief is approved.
 
-At this point, stop the Codex workflow so the user can create the design in Google Stitch.
+#### Generate and refine one design
 
-The user should:
+1. Find or create the project's Stitch project. Use the approved Stitch brief to generate one design for the entire website, in desktop and mobile. If a draft already matches the brief, refine it in place. Use the supplied assets when the generation tool accepts attachments. If an asset cannot be attached, use the brief's fallback and report where the original still needs to be placed.
+2. If Stitch generates one viewport at a time, request the second as the responsive version of the first. Reuse the same design system when supported. Check the project for completed screens after a timeout before deciding how to proceed.
+3. Verify the complete page or page set against the brief in both viewports. Check section order, alignment, typography, brand and asset use, navigation, primary calls to action, contrast, and mobile readability. For a single-page site, review the full scroll and check section links and their landing positions. Correct issues that diverge from the approved brief.
+4. Share the Stitch project link for user review. Apply requested changes to the same design, verify both viewports, and return it for review. Wait for the user to confirm the design is ready.
 
-1. Create one Stitch project for the website.
-2. Run Directions A, B, and C in separate Stitch agent threads or branches.
-3. Generate the complete canonical page set in desktop and mobile for every direction.
-4. Review the three directions using `04-comparison-checklist.md` with the same page order and viewport.
-5. Choose one direction, make any corrections or refinements directly in Google Stitch, and leave one final website design.
+If Stitch generation is unavailable, report the blocker and share the approved brief as the copy-ready fallback.
+
+#### Document the final design
 
 When the user comes back and confirms that the final Google Stitch design is ready:
 
@@ -125,7 +120,7 @@ website-projects/project-name/documents/02-design.md
 
 The `02-design.md` file should be the source-of-truth design artifact for the single final website design produced in Google Stitch. It must capture the final screens, layout, visual system, components, typography, colors, spacing, imagery, interactions, responsive notes, and implementation-relevant design details available from Stitch.
 
-Do not include Direction A/B/C labels, discarded concepts, comparison results, or selection history in `02-design.md`. From this point forward, the workflow must treat the corrected Stitch design as one final design and must not refer to the earlier alternatives.
+Record the approved design and its source references in `02-design.md`.
 
 `02-design.md` must include a `Stitch Fidelity Source Status` section with one of these statuses:
 
@@ -204,8 +199,8 @@ If the user says `Run website_creation_workflow` with new project input:
 If the user says `Approved. Continue website_creation_workflow`:
 
 1. Inspect the existing project documents.
-2. If Discovery was just approved and the Stitch prompt kit does not exist, run `agents/stitch_directions_agent.md`, save all five prompt-kit files, and stop for approval.
-3. If the prompt kit is approved and `02-design.md` does not exist, stop so the user can generate the three designs, choose one, and correct or refine it directly in Google Stitch until one final design remains.
+2. If Discovery was just approved and `stitch-brief.md` does not exist, run `agents/stitch_brief_agent.md`, save the brief, and stop for approval.
+3. If the Stitch brief is approved and `02-design.md` does not exist, use Stage 3 to create or refine the design. Share the Stitch review link and wait for the user to confirm the design is ready.
 4. If the user confirms that the final Stitch design is ready, use Stitch MCP to create or update `02-design.md` for that final design only and set the `Stitch Fidelity Source Status`.
 5. If `02-design.md` exists and is approved, run the Codex Handoff stage only when the status is `SCREEN_LEVEL_READY` or `USER_EXPORT_READY`.
 6. Continue to the next incomplete stage.

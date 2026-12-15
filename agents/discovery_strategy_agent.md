@@ -33,7 +33,7 @@ The output should help the AI understand:
 - what pages or sections are needed
 - what visual direction makes sense
 - what content is available
-- what content, structure, functionality, and brand constraints must remain identical across three Google Stitch visual directions
+- which content, structure, functionality, and brand constraints must carry through the Stitch design
 
 ---
 
@@ -281,7 +281,7 @@ Identify the important website content and assets available from the client.
 Identify the main messages the website should communicate.
 
 ## 10. Stitch Shared Content Lock
-Define the canonical material that must remain identical across Google Stitch Directions A, B, and C:
+Specify the approved content and structure the Stitch design will follow. Include the following details.
 
 - sitemap and page order
 - page-by-page section order and purpose
@@ -291,7 +291,7 @@ Define the canonical material that must remain identical across Google Stitch Di
 - supplied assets and fixed brand rules
 - accessibility, legal, and prohibited-content constraints
 
-Do not invent missing information. Label unresolved items and assumptions clearly so later agents preserve them consistently across all three directions.
+Do not invent missing information. Label unresolved items and assumptions clearly so later agents can carry them through design and review.
 
 ---
 
@@ -306,7 +306,7 @@ Do not invent missing information. Label unresolved items and assumptions clearl
 - Focus only on information needed to plan the website.
 - Translate vague client answers into professional website strategy.
 - Make the document useful for the next AI agents in the workflow.
-- Make the shared content and structure explicit enough that the Stitch Directions Agent can vary only the visual system.
+- Make the content, structure, and brand requirements explicit enough for the Stitch Brief Agent to turn them into one complete prompt.
 
 ---
 
