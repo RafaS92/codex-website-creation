@@ -73,13 +73,13 @@ El blanco es el fondo principal, el azul profundo domina en encabezados y botone
 - **Sobre el doctor.** «Dr. Fernando San Miguel» y «Atención ortopédica de cadera, rodilla y hombro en San Luis Potosí» abren la sección. La biografía ampliará su formación y enfoque con los datos que el consultorio confirme.
 - **Contacto.** «Agenda una valoración ortopédica». Dar prioridad a cómo pedir la cita, seguido de la ubicación y la información para preparar la visita.
 
-## 10. Stitch Shared Content Lock
+## 10. Requisitos de contenido y estructura para Stitch
 
-Esta propuesta queda sujeta a la aprobación de Discovery. Una vez aprobada, las tres variantes comparten una sola página y el mismo orden de secciones, texto, activos, acciones y estados. Las diferencias se limitan al sistema visual.
+Esta propuesta queda sujeta a la aprobación de Discovery. Una vez aprobada, usar estos requisitos de secciones, texto, activos, acciones y estados para diseñar una sola página en Stitch.
 
 ### Navegación y contenido de la página
 
-La navegación común presenta **Inicio**, **Servicios**, **Sobre el doctor** y **Contacto**, en ese orden. El pie repite la marca y la navegación, con el bloque de contacto sujeto a confirmación. Los enlaces de navegación llevan a las anclas de la sección 7. Cada CTA **«Agendar cita»** lleva a `#citas`, dentro de Contacto. Usar el mismo orden en escritorio y móvil.
+La navegación presenta **Inicio**, **Servicios**, **Sobre el doctor** y **Contacto**, en ese orden. El pie repite la marca y la navegación, con el bloque de contacto sujeto a confirmación. Los enlaces de navegación llevan a las anclas de la sección 7. Cada CTA **«Agendar cita»** lleva a `#citas`, dentro de Contacto. Usar el mismo orden en escritorio y móvil.
 
 | Sección | Contenido en orden |
 | --- | --- |
@@ -91,12 +91,12 @@ La navegación común presenta **Inicio**, **Servicios**, **Sobre el doctor** y 
 ### Texto y estados
 
 - **Texto exacto suministrado.** Mantener «Dr. Fernando San Miguel», «San Miguel | Ortopedia · Cirugía Robótica», «Agendar cita», «Ortopedia y cirugía articular de cadera, rodilla y hombro en San Luis Potosí.», «Cadera · Rodilla · Hombro» y los nombres de servicios. Usar «ROSA» al identificar el equipo. «Alta especialidad en cirugía articular» es una frase suministrada por la referencia de 2020. Reservarla para publicación una vez validada su vigencia por el consultorio.
-- **Texto propuesto.** Los titulares y la dirección de contenido de la sección 9 sirven de base para redactar una sola versión en español en el brief compartido. Mantener esa versión idéntica en las tres variantes. Las preguntas del cuestionario también se reutilizan en el mismo orden.
+- **Texto propuesto.** Los titulares y la dirección de contenido de la sección 9 sirven de base para redactar el texto en español en el brief de Stitch. Reutilizar las preguntas del cuestionario en el mismo orden.
 - **Datos pendientes en la maqueta.** Mantener los rótulos editoriales «Teléfono de citas por confirmar», «Ubicación por confirmar» y «Horario por confirmar» mientras falten los datos. Mantener las preguntas frecuentes con el mismo tratamiento editorial donde falte respuesta. Sustituir rótulos y respuestas pendientes con los datos aprobados para la publicación.
 
 ### Acciones, accesibilidad y marca
 
-- **Citas.** La propuesta usa un enlace «Llamar al consultorio» en Contacto como siguiente paso de «Agendar cita», condicionado a que el consultorio confirme el número y la llamada como canal. Las tres maquetas deben usar el mismo estado de la acción mientras el destino esté pendiente. «Ver servicios» lleva a `#servicios`. Los enlaces de articulación y cirugía robótica llevan a las anclas indicadas. El alcance base contempla navegación por anclas y contacto telefónico. Formularios, WhatsApp, agenda integrada y mapa embebido quedan fuera de ese alcance inicial.
-- **Activos y color.** Usar el logotipo `IMG_4038.jpg` con sus proporciones, colores y fondo originales, y la misma fotografía `IMG_4040.jpg` en la portada. Las otras tres imágenes sirven como referencia. La paleta del cuestionario incluye azul profundo `#2A627E`, azul claro `#99EEFA`, blanco frío `#F3FDFF` y blanco `#FFFFFF`. El cuestionario identifica estos valores como aproximados. Mantener blanco como fondo principal, azul profundo para encabezados y CTA, azul claro como acento y tipografía sans serif legible.
+- **Citas.** La propuesta usa un enlace «Llamar al consultorio» en Contacto como siguiente paso de «Agendar cita», condicionado a que el consultorio confirme el número y la llamada como canal. Mostrar «Teléfono de citas por confirmar» mientras falte esa confirmación. «Ver servicios» lleva a `#servicios`. Los enlaces de articulación y cirugía robótica llevan a las anclas indicadas. El alcance base contempla navegación por anclas y contacto telefónico. Formularios, WhatsApp, agenda integrada y mapa embebido quedan fuera de ese alcance inicial.
+- **Activos y color.** Usar el logotipo `IMG_4038.jpg` con sus proporciones, colores y fondo originales, y la fotografía `IMG_4040.jpg` en la portada. Las otras tres imágenes sirven como referencia. La paleta del cuestionario incluye azul profundo `#2A627E`, azul claro `#99EEFA`, blanco frío `#F3FDFF` y blanco `#FFFFFF`. El cuestionario identifica estos valores como aproximados. Mantener blanco como fondo principal, azul profundo para encabezados y CTA, azul claro como acento y tipografía sans serif legible.
 - **Accesibilidad.** Mantener navegación por teclado con foco visible, jerarquía semántica de encabezados, contraste legible, texto alternativo descriptivo para imágenes informativas y acciones fáciles de tocar. La página completa debe funcionar en móvil y escritorio. Al seguir un enlace interno, el encabezado de destino debe quedar visible y el orden de lectura debe seguir el orden de las secciones.
 - **Validación antes de publicar.** Confirmar con el consultorio datos de contacto, credenciales, servicios, uso de imágenes y contenido legal aplicable al alcance final. Evitar promesas de resultados, estadísticas sin respaldo, testimonios inventados y afirmaciones clínicas o comparativas que el consultorio no haya validado.

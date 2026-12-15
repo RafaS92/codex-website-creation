@@ -157,7 +157,7 @@ Do not use navy blue, green, or brown. The supplied colors should be treated as 
 
 No website links, screenshots, logos, moodboards, or other visual references were supplied with this stage.
 
-The questionnaire itself points toward a clean, minimal, elegant, refined, organic, and natural presentation. Later visual directions may interpret those qualities differently, but must preserve the fixed palette and prohibited colors unless the client revises them. Authentic nature and location photography would likely support the intended emotional experience, but no imagery has yet been supplied.
+The questionnaire itself points toward a clean, minimal, elegant, refined, organic, and natural presentation. Preserve the fixed palette and color restrictions unless the client revises them. Authentic nature and location photography would likely support the intended emotional experience, but no imagery has yet been supplied.
 
 ## 7. Recommended Website Structure
 
@@ -277,9 +277,9 @@ This is messaging direction, not approved final copy.
 
 The website may describe relaxation, support, balance, resilience, and the client’s experience. It should not promise cures, diagnose conditions, guarantee results, discourage medical treatment, or imply that any service replaces licensed medical care.
 
-## 10. Stitch Shared Content Lock
+## 10. Stitch Content and Structure Requirements
 
-The following canonical material must remain identical across all three Stitch website directions. Only the visual system may vary.
+Use the following requirements for the Stitch website design.
 
 ### Sitemap and page order
 
@@ -317,7 +317,7 @@ The following canonical material must remain identical across all three Stitch w
 - Contextual: **Ask Which Therapy Is Right for Me**
 - Events: **View Upcoming Events**
 
-CTA wording may change only through client revision; hierarchy and destination intent must remain the same across all directions.
+Preserve the CTA hierarchy and intended destinations. Change CTA wording only through client revision.
 
 ### Forms, integrations, and interactions
 

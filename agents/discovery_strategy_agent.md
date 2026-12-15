@@ -280,7 +280,7 @@ Identify the important website content and assets available from the client.
 ## 9. Key Messages
 Identify the main messages the website should communicate.
 
-## 10. Stitch Shared Content Lock
+## 10. Stitch Content and Structure Requirements
 Specify the approved content and structure the Stitch design will follow. Include the following details.
 
 - sitemap and page order

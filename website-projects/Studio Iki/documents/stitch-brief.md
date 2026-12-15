@@ -1,16 +1,4 @@
-# Direction A: Quiet Editorial Sanctuary
-
-## How to Run This Prompt
-
-Paste this entire prompt into a dedicated Direction A agent thread or branch inside the Studio IKI Stitch project. Generate only this direction in that thread. Do not generate or discuss the other directions.
-
-## Shared Master Brief
-
-Use the complete contents of `00-master-brief.md` exactly as supplied with this prompt. The shared master brief is reproduced verbatim below and is authoritative.
-
-<!-- SHARED MASTER BRIEF START -->
-
-# Studio IKI — Shared Master Brief
+# Studio IKI — Stitch Brief
 
 ## Project and Business Overview
 
@@ -51,7 +39,7 @@ These are approved strategic labels for the concept work. Do not change their hi
 8. Privacy Policy
 9. Terms / Booking Policy
 
-The Terms / Booking Policy page may ultimately be conditional on the confirmed booking model, but include a clearly marked content-pending page in every direction so scope remains comparable.
+Include a clearly marked content-pending Terms / Booking Policy page while the booking model is being confirmed.
 
 ## Canonical Page Requirements
 
@@ -183,55 +171,49 @@ Do not use navy blue, green, or brown. The experience must remain professional, 
 
 ## Content and Structure Lock
 
-This brief is the canonical source for all three directions. Do not rewrite, remove, add, reprioritize, merge, split, or relocate pages, sections, content meanings, CTAs, form purposes, interactions, legal constraints, unresolved-item placeholders, or conversion priorities. Do not introduce new offers, claims, functionality, or business facts. Generate the same complete website with the same content density and level of polish in each direction. Only the visual system—composition, layout rhythm, typography, palette application, imagery treatment, spacing, component styling, navigation/footer presentation, and motion language—may change.
-
-<!-- SHARED MASTER BRIEF END -->
-
-## Content and Structure Lock
-
-Follow the lock inside the shared master brief without exception. Direction A changes only the visual system described below.
+Preserve the page and section order, content meaning, CTAs, form purposes, interactions, legal constraints, unresolved-item placeholders, and conversion priorities in this brief. Use only the offers, claims, functionality, and business facts specified here.
 
 ## Visual Direction
 
 ### Design Intent
 
-Create a quiet editorial sanctuary: refined, thoughtful, and human. The visual language should evoke a beautifully paced independent journal set within a restorative retreat. It must feel credible enough for professional education and warm enough for personal care.
+Create a soft architectural rhythm: ordered, grounded, and quietly contemporary. The visual language should evoke a thoughtfully designed wellness pavilion, using modular structure, tactile surfaces, and balanced geometry to make extensive information feel effortless to navigate.
 
 ### Layout and Composition
 
-Use a restrained editorial grid with broad margins, narrow readable text columns, occasional asymmetric image-and-copy compositions, and deliberate shifts between intimate passages and expansive breathing space. Keep the seminar CTA visible but never loud. Use fine rules, measured alignment, and subtle section numbering to create orientation. Avoid card-heavy uniformity; let key stories unfold as editorial spreads.
+Use a clear modular grid with composed content bands, offset but balanced two-column sections, and softly framed zones that make each topic easy to scan. Build rhythm through alternating full-width and contained sections, consistent alignment, and framed content blocks. Keep the seminar conversion visibly integrated into the grid. Use cards selectively for services, credentials, events, and next steps.
 
 ### Typography
 
-Pair an elegant, highly legible contemporary serif for display headings and selected pull quotes with a neutral humanist sans serif for body copy, navigation, labels, and forms. Use a disciplined type scale, generous line height, and modest contrast in weight. Do not use decorative calligraphy or pseudo-Japanese typography.
+Use a warm humanist sans serif as the primary family for headings, body copy, navigation, labels, and forms. Introduce a restrained serif only for brief philosophical statements or small accent lines. Use clean weight changes, compact labels, and a highly systematic type scale. Do not use decorative calligraphy or pseudo-Japanese typography.
 
 ### Color Application
 
-Let Porcelain dominate backgrounds. Use Plum Gray for primary text and strong actions, Warm Greige for quiet panels and dividers, and Soft Mauve or Dusty Lavender as sparing editorial accents. Keep large reading areas low-noise and verify all color combinations against AA contrast.
+Build the page from Porcelain and Warm Greige architectural planes. Use Plum Gray for text, navigation, and primary actions. Apply Dusty Lavender to selected structural bands and Soft Mauve to active states, small markers, and secondary emphasis. Let color define zones and navigation through content while maintaining AA contrast and avoiding visual heaviness.
 
 ### Imagery and Graphics
 
-Use generous documentary-style image placeholders with natural light, tactile detail, and honest environmental framing. Prefer quiet landscape crops and close human details over posed wellness clichés. Use simple typographic captions and no ornamental cultural motifs.
+Use carefully cropped image placeholders embedded within the grid: rectilinear landscape frames, controlled portrait ratios, and occasional inset details. Favor natural materials, filtered light, spaces, hands, and teaching context. Pair images with subtle solid-color geometry or cropped tonal fields, never generic spiritual symbols or cultural ornament.
 
 ### Spacing and Components
 
-Use generous vertical rhythm, fine borders, minimally rounded or square components, text-led service summaries, restrained accordion styling, and elegant form fields with clear states. Buttons should feel precise and calm, with a solid primary treatment and a simple secondary text or outline treatment.
+Use medium-generous spacing with a consistent modular scale. Components should have softly rounded corners, gentle filled surfaces, clear internal padding, and minimal shadow. Use structured service and event cards, segmented path choices, credential rows, substantial accordion headers, and clear form containers. Buttons should feel tactile and assured, with filled primary and softly outlined secondary styles.
 
 ### Navigation and Footer
 
-Use a slim editorial header with a compact wordmark treatment, clear page links, and one composed primary CTA. On mobile, use a full-height but visually spare menu. Build a structured multi-column footer with a quiet closing statement, navigation, inquiry routes, location context, and legal links.
+Use a contained architectural header aligned to the main content grid, with strong active-page indication and a clearly housed seminar CTA. On mobile, use a structured slide-in or full-screen menu with grouped navigation. Build the footer as a layered information block with distinct zones for brand, page links, inquiry routes, location context, social placeholders, and legal links.
 
 ### Motion and Interaction
 
-Use subtle fades, short vertical reveals, calm underline transitions, and restrained image scaling. Motion should clarify hierarchy, never create spectacle. Respect reduced-motion settings and keep all information available without animation.
+Use short panel transitions, small state shifts, controlled card elevation, and measured accordion expansion. Section entrances may use restrained staggered reveals that follow the grid. Motion should reinforce structure and response, with a complete reduced-motion alternative and no motion-dependent content.
 
 ## Complete Page Generation Requirements
 
-Generate all nine canonical pages in the specified order and with every required section, state, placeholder, and CTA. Produce coherent desktop and mobile screens for each page, plus tablet-aware layouts where needed. Maintain the same Direction A visual system, components, type scale, navigation, forms, and footer across the complete site.
+Generate one complete website design with all nine canonical pages in the specified order and with every required section, state, placeholder, and CTA. Produce desktop and mobile screens for each page, plus tablet-aware layouts where needed. Use consistent components, typography, navigation, forms, and footer across the site.
 
 ## Responsive and Accessibility Requirements
 
-Apply every responsive and accessibility requirement in the shared brief. On mobile, preserve editorial hierarchy while converting asymmetric compositions into a logical single-column reading order. Keep actions comfortably tappable, type readable, forms fully labelled, focus states obvious, and overlays nonessential.
+On mobile, collapse the modular grid into a clear single-column sequence while retaining section boundaries and conversion priority. Keep actions comfortably tappable, type readable, forms fully labelled, focus states obvious, and any slide-in navigation fully operable by keyboard.
 
 ## Final Stitch Self-Check
 
@@ -244,4 +226,3 @@ Before finishing, confirm that:
 - The seminar remains the primary conversion and therapy inquiry remains secondary.
 - All pending content is visibly labelled without invented details.
 - Contrast, focus, keyboard behavior, touch targets, reading order, form states, and reduced motion meet the brief.
-- Only the visual system differs from the other possible directions.
